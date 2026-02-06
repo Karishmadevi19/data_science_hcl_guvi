@@ -1,0 +1,4 @@
+{"timestamp": "2026-02-01T13:25:14.859163", "contract_id": "20a0c90a-5831-486d-b37d-c4505df3a331", "action": "upload", "metadata": {"filename": "Employee-Non-Disclosure-Agreement-Template_1.pdf", "file_type": "pdf", "text_length": 2208}}
+{"timestamp": "2026-02-01T13:25:17.196468", "contract_id": "cdb2516a-dcd4-4595-9ca6-9ae0835d1a9e", "action": "upload", "metadata": {"filename": "Employee-Non-Disclosure-Agreement-Template_1.pdf", "file_type": "pdf", "text_length": 2208}}
+{"timestamp": "2026-02-01T13:25:33.730105", "contract_id": "cdb2516a-dcd4-4595-9ca6-9ae0835d1a9e", "action": "analyze", "metadata": {"contract_type": "employment", "risk_score": 0.0, "clause_count": 1}}
+{"timestamp": "2026-02-01T13:25:33.870209", "contract_id": "20a0c90a-5831-486d-b37d-c4505df3a331", "action": "analyze", "metadata": {"contract_type": "employment", "risk_score": 0.0, "clause_count": 1}}

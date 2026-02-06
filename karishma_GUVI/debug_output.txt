@@ -1,0 +1,15 @@
+Analyzed text length: 501
+Extracted 4 clauses.
+Clause 1 Header: 1. Termination
+Clause 1 Text snippets: The Company may terminate this Agreement at any ti...
+Clause 2 Header: 2. Liability
+Clause 2 Text snippets: The Consultant shall indemnify the Company against...
+Clause 3 Header: 3. Non-Compete
+Clause 3 Text snippets: The Employee shall not compete with the Company fo...
+Clause 4 Header: 4. Jurisdiction
+Clause 4 Text snippets: This Agreement is subject to the exclusive jurisdi...
+
+Risk Analysis Result:
+Score: 33.75
+Level: low
+Flags:

@@ -1,0 +1,60 @@
+VENDOR SERVICE AGREEMENT
+
+This Agreement is entered into on 01 January 2026 between:
+
+ABC Tech Solutions Pvt. Ltd., having its registered office at Chennai, India
+("Company")
+
+AND
+
+XYZ Services, a sole proprietorship having its place of business at Bangalore, India
+("Vendor")
+
+1. SCOPE OF SERVICES
+The Vendor shall provide software development and maintenance services as requested by the Company from time to time. The exact scope of work may be modified by the Company at its sole discretion without prior notice.
+
+2. PAYMENT TERMS
+The Company may, at its discretion, release payments within a reasonable time after completion of services. No interest shall be payable for delayed payments.
+
+3. OBLIGATIONS OF VENDOR
+The Vendor shall:
+a) Perform services with best efforts.
+b) Comply with all instructions issued by the Company, whether written or oral.
+c) Bear all costs incurred in the performance of services.
+
+4. TERMINATION
+The Company may terminate this Agreement at any time, with or without cause, by providing 3 days’ notice.
+The Vendor shall not have the right to terminate this Agreement under any circumstances.
+
+Upon termination, the Vendor shall immediately refund any amounts received.
+
+5. PENALTIES
+In case of any delay, defect, or dissatisfaction in services as determined solely by the Company, the Vendor shall be liable to pay a penalty of INR 50,000 per day without any upper limit.
+
+6. INDEMNITY
+The Vendor agrees to fully indemnify, defend, and hold harmless the Company from any losses, claims, damages, or expenses arising directly or indirectly from this Agreement, including those caused by the Company’s own negligence.
+
+7. LIMITATION OF LIABILITY
+The Company shall not be liable for any direct, indirect, incidental, or consequential damages under this Agreement.
+
+8. CONFIDENTIALITY
+The Vendor shall keep all information confidential indefinitely, including information that is publicly available.
+
+9. INTELLECTUAL PROPERTY
+All intellectual property, whether created before or during the term of this Agreement, shall vest exclusively with the Company.
+The Vendor waives all present and future rights to such intellectual property.
+
+10. NON-COMPETE
+The Vendor shall not engage in any business similar to the Company’s business anywhere in India for a period of 5 years after termination of this Agreement.
+
+11. AUTO-RENEWAL
+This Agreement shall automatically renew for successive periods of 3 years unless terminated by the Company.
+
+12. GOVERNING LAW AND JURISDICTION
+This Agreement shall be governed by the laws of England.
+Any disputes shall be resolved exclusively by arbitration in London, UK.
+
+13. AMBIGUOUS CLAUSE
+The Vendor shall take all reasonable and necessary actions to ensure complete satisfaction of the Company at all times.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.

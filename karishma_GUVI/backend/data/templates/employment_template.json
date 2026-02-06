@@ -1,0 +1,13 @@
+{
+    "name": "Standard Employment Agreement",
+    "type": "employment",
+    "clauses": [
+        "This Employment Agreement is made between the Employer and the Employee.",
+        "The Employee shall perform the duties of the position faithfully and to the best of their ability.",
+        "The Employee shall be entitled to an annual salary as set forth in the Offer Letter, payable in accordance with the Company's standard payroll practices.",
+        "The employment is at-will, meaning accurately that either party may terminate the employment relationship at any time, with or without cause, and with or without notice.",
+        "The Employee agrees not to disclose any Confidential Information to third parties during or after the term of employment.",
+        "This Agreement shall be governed by and construed in accordance with the laws of India.",
+        "Any dispute arising out of this Agreement shall be subject to the exclusive jurisdiction of the courts in [City], India."
+    ]
+}
